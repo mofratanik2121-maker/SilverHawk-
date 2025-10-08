@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+     font-family: "Open Sans", sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=Kode+Mono:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+header .top-header {
+background-color: #173a69;
+padding: 10px 0;
+
+}
+header .top-header .container{
+display: grid;
+grid-template-columns: 1fr 1fr;
+
+}
+header .top-header .container .left-side ul {
+list-style-type: none;
+
+}
+header .top-header .container .left-side ul li {
+display: inline-block;
+margin-right: 48px;
+
+}
+header .top-header .container .left-side ul li a {
+text-decoration: none;
+color: white;
+font-size: 13px;
+}
+header .top-header .container .left-side ul li a i {
+    margin-right: 8px;
+}
+header .top-header .container .right-side {
+    text-align: right;
+}
+header .top-header .container .right-side i {
+    color: white;
+}
+header .top-header .container .right-side i:nth-child(2) {
+    margin: 0 30px;
+}
+header .main-menu {
+    padding: 15px 0;
+}
+header .main-menu .container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;    
+}
+header .main-menu .container .nav-column{
+    text-align: right;
+}
+header .main-menu .container .nav-column ul {
+    list-style-type: none;
+}
+header .main-menu .container .nav-column ul li {
+    display: inline-block;
+}
+header .main-menu .container .nav-column ul li a {
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    padding: 0 39px;
+    position: relative;
+}
+header .main-menu .container .nav-column ul li:last-child a {
+    padding: 0;
+}
+header .main-menu .container .nav-column ul li a::after{
+    content:'';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: rgb(0, 45, 128);
+    left: 0%;
+    bottom: -30px;
+    transition: .4s;
+}
+header .main-menu .container .nav-column ul li a:hover::after{
+    width: 100%;
+}
+.inner-banner {
+    min-height: 270px;
+    background-image: url(images/service2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    align-content: center;
+}
+.inner-banner .container {
+    text-align: center;
+    color: white;
+}
+.offer-section {
+    padding: 90px 0;
+}
+.section-header {
+    text-align: center;
+}
+.section-header h2 {
+    text-transform: uppercase;
+    font-size: 28px;
+    display: inline-block;
+    position: relative;
+}
+.section-header h2::after{
+    content: '';
+    position: absolute;
+    background-image: url(images/pin.png);
+    height: 30px;
+    width: 100%;
+    background-repeat: no-repeat;
+    left: 25%;
+    top: 50px;
+}
+.offer-section .services {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+margin-top: 94px;
+}
+.offer-section .services .coloumn {
+    text-align: center;
+}
+.offer-section .services .coloumn p {
+    margin-top: 10px;
+}
+
+.boom .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 200px;
+    padding: 90px 0;
+
+}
+.boom .container h4 {
+    text-align: center;
+    font-size: 18px;
+}
+.boom .container p {
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer .qc{
+    padding: 90px 0;
+    background-color: #173a69;
+}
+footer .qc a{
+    text-decoration: none;
+    color:white;
+    font-weight: 800;
+}
+footer .qc .container  {
+    text-align: center;
+    color:white;
+    font-size: 24px;
+    
+}
+.icon{
+    text-align: center;
+    padding-top: 50px;
+    
+} 
+.icong  {
+    padding: 40px 0;
+
+}
+.icong i {
+    border: 2px solid #7f7f7f;
+    color: #7f7f7f;
+    border-radius: 50%;
+    text-align: center;
+    padding: 5px;
+    height: 30px;
+    width: 30px;
+    align-content: center;
+    font-size: 20px;
+}
+
+.icong i:hover{
+    border-color: white;
+    color:white;
+    background-color:#173a69;
+
+}
+.socket {
+    
+    background-color: black;
+    
+}
+.socket p{
+    padding: 30px 0;
+    text-align: center;
+    align-content: center;
+    color: white;
+}
+.socket p a{
+    text-decoration: none;
+    font-weight: 700;
+    color: white;
+}

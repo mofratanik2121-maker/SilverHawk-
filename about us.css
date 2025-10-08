@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+     font-family: "Open Sans", sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=Kode+Mono:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+header .top-header {
+background-color: #173a69;
+padding: 10px 0;
+
+}
+header .top-header .container{
+display: grid;
+grid-template-columns: 1fr 1fr;
+
+}
+header .top-header .container .left-side ul {
+list-style-type: none;
+
+}
+header .top-header .container .left-side ul li {
+display: inline-block;
+margin-right: 48px;
+
+}
+header .top-header .container .left-side ul li a {
+text-decoration: none;
+color: white;
+font-size: 13px;
+}
+header .top-header .container .left-side ul li a i {
+    margin-right: 8px;
+}
+header .top-header .container .right-side {
+    text-align: right;
+}
+header .top-header .container .right-side i {
+    color: white;
+}
+header .top-header .container .right-side i:nth-child(2) {
+    margin: 0 30px;
+}
+header .main-menu {
+    padding: 15px 0;
+}
+header .main-menu .container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;    
+}
+header .main-menu .container .nav-column{
+    text-align: right;
+}
+header .main-menu .container .nav-column ul {
+    list-style-type: none;
+}
+header .main-menu .container .nav-column ul li {
+    display: inline-block;
+}
+header .main-menu .container .nav-column ul li a {
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    padding: 0 39px;
+    position: relative;
+}
+header .main-menu .container .nav-column ul li:last-child a {
+    padding: 0;
+}
+header .main-menu .container .nav-column ul li a::after{
+    content:'';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: rgb(0, 45, 128);
+    left: 0%;
+    bottom: -30px;
+    transition: .4s;
+}
+header .main-menu .container .nav-column ul li a:hover::after{
+    width: 100%;
+}
+.inner-banner {
+    min-height: 270px;
+    background-image: url(images/service2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    align-content: center;
+}
+.inner-banner .container {
+    text-align: center;
+    color: white;
+}
+.About-uss {
+padding: 90px 0;
+height: 262px;
+background-image: url(images/aboutb.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+margin-top: 90px;
+}
+.About-uss .container {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+}
+.About-uss .container .right-side {
+ margin-top: 20px;
+}
+.About-uss .container .right-side h2{
+    padding: 20px 0;
+    padding-left: 4px;
+}
+.About-uss .container .right-side p{
+    margin-top: 20px;
+    font-size: 15px;
+
+}
+.cards .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;  
+  gap: 30px;
+  padding-right: 300px;
+}
+.cards {
+    
+    height: ;
+    background-image: url(images/aboutback1.jpg);
+    background-size: cover;
+    padding: 80px;
+    background-image: cover;
+}
+.cards .container .card1{
+    width: 360px;
+    height:360px ;
+    background-color: white;
+    padding: 40px;
+      text-align: center;
+    align-content: center;
+}
+.cards .container .card2{
+    width: 360px;
+    height:360px ;
+    background-color: white;
+    padding: 40px;
+      text-align: center;
+    align-content: center;
+}
+.cards .container .card3{
+    width: 360px;
+    height: 360px;
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    align-content: center;
+    
+}
+.card1 {
+text-align: justify;
+}
+.card2 {
+text-align: justify;
+}
+
+.card3 p{
+text-align: justify;
+}
+
+.container .pic {
+   align-content:center ;
+}
+.h .container {
+    padding: 15px 0;
+    font-weight: 800;
+    text-align: center;
+}
+.h .container a{
+    text-decoration: none;
+    color: #173a69;
+}
+
+.pic  {
+    width:;
+    height:;
+    background-image: url(images/aboutback.jpg);
+    
+    background-size: cover;
+    text-align: center;
+    background-repeat: no-repeat;
+    
+}
+.pic{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding:100px 170px ;
+    gap: 40px;
+    
+}
+.pic .part1 h3{
+    padding-top: 15px;
+    padding-bottom: 10px;
+
+    color:#173a69;
+}
+.pic .part2 h3{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    color: #173a69;
+}
+.pic .part3 h3{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    color: #173a69;
+}
+
+
+
+footer .qc{
+    padding: 90px 0;
+    background-color: #173a69;
+}
+footer .qc a{
+    text-decoration: none;
+    color:white;
+    font-weight: 800;
+}
+footer .qc .container  {
+    text-align: center;
+    color:white;
+    font-size: 24px;
+    
+}
+.icon{
+    text-align: center;
+    padding-top: 50px;
+    
+} 
+.icong  {
+    padding: 40px 0;
+
+}
+.icong i {
+    border: 2px solid #7f7f7f;
+    color: #7f7f7f;
+    border-radius: 50%;
+    text-align: center;
+    padding: 5px;
+    height: 30px;
+    width: 30px;
+    align-content: center;
+    font-size: 20px;
+}
+
+.icong i:hover{
+    border-color: white;
+    color:white;
+    background-color:#173a69;
+
+}
+.socket {
+    padding-bottom: 0;
+    background-color: black;
+    
+}
+.socket p{
+    padding: 30px 0;
+    text-align: center;
+    align-content: center;
+    color: white;
+}
+.socket p a{
+    text-decoration: none;
+    font-weight: 700;
+    color: white;
+}
